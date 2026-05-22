@@ -2,6 +2,6 @@
 
 Treinamento obrigatorio em Seguranca do Trabalho na Construcao Civil.
 
-Acesse: https://kabelomtd.github.io/treinamento-mdo
+Acesse: https://mestredasobrasexpress-byte.github.io/treinamento-mdo
 
 Base legal: Portaria MTE 1.419/2024 - NR-01 - NR-18 - NR-35 - NR-06
